@@ -1,0 +1,20 @@
+/* apps/web-app/src/components/AgentOffice.css */
+.agent-sprite {
+  width: 32px;
+  height: 32px;
+  background-image: url('/images/agents/characters.png');
+  animation: idle 2s steps(4) infinite;
+  /* เพิ่ม image-rendering เพื่อให้ pixel art ชัดเจน ไม่เบลอ */
+  image-rendering: pixelated;
+}
+.agent-working {
+  animation: typing 0.5s steps(2) infinite;
+}
+@keyframes idle {
+  from { background-position: 0 0; }
+  to { background-position: -128px 0; }
+}
+@keyframes typing {
+  from { background-position: 0 -32px; }
+  to { background-position: -64px -32px; }
+}
