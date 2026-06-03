@@ -6,7 +6,7 @@ import './AgentOffice.css';
 const AGENTS = [
   {
     id: 'scraper',
-    name: 'Scraping Bot',
+    name: 'บอทดึงข้อมูล',
     emoji: '🕷️',
     task: 'กำลังดึงข้อมูล Facebook...',
     color: '#3b82f6',
@@ -17,7 +17,7 @@ const AGENTS = [
   },
   {
     id: 'scorer',
-    name: 'Scoring Manager',
+    name: 'ระบบคำนวณคะแนน',
     emoji: '📊',
     task: 'กำลังคำนวณคะแนน...',
     color: '#eab308',
@@ -28,7 +28,7 @@ const AGENTS = [
   },
   {
     id: 'analyst',
-    name: 'Gemini Analyst',
+    name: 'Gemini นักวิเคราะห์',
     emoji: '🧠',
     task: 'กำลังวิเคราะห์คอนเทนต์...',
     color: '#a855f7',
@@ -39,7 +39,7 @@ const AGENTS = [
   },
   {
     id: 'notifier',
-    name: 'TG Broadcaster',
+    name: 'บอทส่ง Telegram',
     emoji: '📨',
     task: 'กำลังส่งแจ้งเตือน Telegram...',
     color: '#10b981',
@@ -51,11 +51,11 @@ const AGENTS = [
 ];
 
 const CHAT_LOG = [
-  { author: 'Owner (คุณ)', badge: 'command', badgeLabel: 'Command', body: 'เริ่มระบบ Monitor ได้เลย ดึงข้อมูลคู่แข่งทั้ง 4 เพจ' },
-  { author: 'Scraping Bot', badge: 'report', badgeLabel: 'Report', body: 'เริ่มดึงข้อมูลจาก Comcraft, Techhub, CPUCore2Duo, Extreme IT เจอทั้งหมด 48 โพสต์' },
-  { author: 'Scoring Manager', badge: 'report', badgeLabel: 'Report', body: 'คำนวณคะแนนเสร็จแล้ว Top 5 โพสต์ที่ปังที่สุดมาจาก Comcraft 2 โพสต์, Extreme IT 2 โพสต์, Techhub 1 โพสต์' },
-  { author: 'Gemini Analyst', badge: 'success', badgeLabel: 'Analysis', body: 'วิเคราะห์ครบ 5 โพสต์แล้ว พบว่า Hook แบบ "เปรียบเทียบสเปก" ได้ Engagement สูงสุด แนะนำให้ Advice ลองใช้แนวเดียวกัน' },
-  { author: 'TG Broadcaster', badge: 'success', badgeLabel: 'Sent', body: 'ส่งรีพอร์ตเข้า Telegram สำเร็จ ✅ ข้อความถูกส่งเข้ากลุ่ม Advice Team เรียบร้อยครับ' },
+  { author: 'เจ้าของ (คุณ)', badge: 'command', badgeLabel: 'คำสั่ง', body: 'เริ่มระบบ Monitor ได้เลย ดึงข้อมูลคู่แข่งทั้ง 4 เพจ' },
+  { author: 'บอทดึงข้อมูล', badge: 'report', badgeLabel: 'รายงาน', body: 'เริ่มดึงข้อมูลจาก Comcraft, Techhub, CPUCore2Duo, Extreme IT เจอทั้งหมด 48 โพสต์' },
+  { author: 'ระบบคำนวณคะแนน', badge: 'report', badgeLabel: 'รายงาน', body: 'คำนวณคะแนนเสร็จแล้ว Top 5 โพสต์ที่ปังที่สุดมาจาก Comcraft 2 โพสต์, Extreme IT 2 โพสต์, Techhub 1 โพสต์' },
+  { author: 'Gemini นักวิเคราะห์', badge: 'success', badgeLabel: 'การวิเคราะห์', body: 'วิเคราะห์ครบ 5 โพสต์แล้ว พบว่า Hook แบบ "เปรียบเทียบสเปก" ได้ Engagement สูงสุด แนะนำให้ Advice ลองใช้แนวเดียวกัน' },
+  { author: 'บอทส่ง Telegram', badge: 'success', badgeLabel: 'ส่งแล้ว', body: 'ส่งรีพอร์ตเข้า Telegram สำเร็จ ✅ ข้อความถูกส่งเข้ากลุ่ม Advice Team เรียบร้อยครับ' },
 ];
 
 export function AgentOffice() {
@@ -85,19 +85,19 @@ export function AgentOffice() {
         <div className="sidebar-logo">
           <div className="sidebar-logo-icon">A</div>
           <div className="sidebar-logo-text">
-            <span className="sidebar-logo-title">Advice</span>
-            <span className="sidebar-logo-sub">Virtual Office</span>
+            <span className="sidebar-logo-title">Advice สามร้อยยอด</span>
+            <span className="sidebar-logo-sub">ออฟฟิศเสมือนจริง</span>
           </div>
         </div>
         <nav className="sidebar-nav">
           {[
-            { icon: '🏢', label: 'Office Overview', active: true },
-            { icon: '💬', label: 'Chat Center', active: false },
-            { icon: '👥', label: 'Characters', active: false },
-            { icon: '📋', label: 'Workflow Board', active: false },
-            { icon: '📖', label: 'Skills / SOP', active: false },
-            { icon: '📊', label: 'Reports', active: false },
-            { icon: '⚙️', label: 'Settings', active: false },
+            { icon: '🏢', label: 'ภาพรวมออฟฟิศ', active: true },
+            { icon: '💬', label: 'ศูนย์แชท', active: false },
+            { icon: '👥', label: 'ตัวละคร', active: false },
+            { icon: '📋', label: 'บอร์ดขั้นตอนงาน', active: false },
+            { icon: '📖', label: 'ทักษะ / SOP', active: false },
+            { icon: '📊', label: 'รายงาน', active: false },
+            { icon: '⚙️', label: 'ตั้งค่า', active: false },
           ].map(item => (
             <button key={item.label} className={`sidebar-item ${item.active ? 'active' : ''}`}>
               <span className="sidebar-item-icon">{item.icon}</span>
@@ -108,7 +108,7 @@ export function AgentOffice() {
         <div className="sidebar-workspace">
           <div className="workspace-dot" />
           <div className="workspace-info">
-            <span className="workspace-label">Workspace</span>
+            <span className="workspace-label">พื้นที่ทำงาน</span>
             <span className="workspace-name">Advice สามร้อยยอด</span>
           </div>
         </div>
@@ -123,7 +123,7 @@ export function AgentOffice() {
               <span className={`topbar-chip-dot ${i === activeIdx ? 'green' : 'yellow'}`} />
               <span>{agent.emoji} {agent.name}</span>
               <span style={{ color: i === activeIdx ? '#22c55e' : '#64748b', fontWeight: 600 }}>
-                {i === activeIdx ? '● Online' : '○ Idle'}
+                {i === activeIdx ? '● ออนไลน์' : '○ พัก'}
               </span>
             </div>
           ))}
@@ -132,22 +132,22 @@ export function AgentOffice() {
         {/* Header */}
         <div className="office-header">
           <div className="office-header-left">
-            <span className="office-header-label">Office Overview</span>
-            <h1 className="office-header-title">Advice Command Center</h1>
+            <span className="office-header-label">ภาพรวมออฟฟิศ</span>
+            <h1 className="office-header-title">ศูนย์บัญชาการ Advice</h1>
             <p className="office-header-desc">
               หน้าหลักสำหรับดูสถานะ Agent ทั้ง 4 ตัว และงานเสี่ยงที่ต้องดูแล
             </p>
           </div>
-          <div className="owner-badge">✅ Owner verified</div>
+          <div className="owner-badge">✅ ยืนยันเจ้าของแล้ว</div>
         </div>
 
         {/* Status Cards */}
         <div className="status-cards">
           {[
-            { value: '48', label: 'Posts Scraped', cls: 'blue', active: activeIdx === 0 },
-            { value: '5', label: 'Top Ranked', cls: 'yellow', active: activeIdx === 1 },
-            { value: '5/5', label: 'AI Analyzed', cls: 'purple', active: activeIdx === 2 },
-            { value: '✅', label: 'TG Sent', cls: 'green', active: activeIdx === 3 },
+            { value: '48', label: 'โพสต์ที่ดึงข้อมูล', cls: 'blue', active: activeIdx === 0 },
+            { value: '5', label: 'อันดับสูงสุด', cls: 'yellow', active: activeIdx === 1 },
+            { value: '5/5', label: 'AI วิเคราะห์สำเร็จ', cls: 'purple', active: activeIdx === 2 },
+            { value: '✅', label: 'ส่ง Telegram แล้ว', cls: 'green', active: activeIdx === 3 },
           ].map((card, i) => (
             <div key={i} className={`status-card ${card.cls} ${card.active ? 'active' : ''}`}>
               <span className="status-card-value">{card.value}</span>
@@ -159,41 +159,43 @@ export function AgentOffice() {
         {/* Agent Live Map */}
         <div className="office-map-wrapper">
           <div className="office-map-header">
-            <span className="office-map-title">Agent Live Map</span>
+            <span className="office-map-title">แผนที่จำลองบอททำงาน</span>
           </div>
           <div className="office-map">
-            <img src="/images/pixel-office-bg.png" alt="Pixel Office" />
-            
-            {/* Room Labels */}
-            <span className="room-label" style={{ top: '8%', left: '20%' }}>1. Scraping</span>
-            <span className="room-label" style={{ top: '8%', right: '20%' }}>2. Scoring</span>
-            <span className="room-label" style={{ bottom: '25%', left: '20%' }}>3. AI Analysis</span>
-            <span className="room-label" style={{ bottom: '25%', right: '20%' }}>4. Telegram</span>
+            <div className="office-map-content">
+              <img src="/images/pixel-office-bg.png" alt="ผังออฟฟิศเสมือนจริง" />
+              
+              {/* Room Labels */}
+              <span className="room-label" style={{ top: '8%', left: '20%' }}>1. ดึงข้อมูล</span>
+              <span className="room-label" style={{ top: '8%', right: '20%' }}>2. จัดอันดับ</span>
+              <span className="room-label" style={{ bottom: '25%', left: '20%' }}>3. วิเคราะห์ AI</span>
+              <span className="room-label" style={{ bottom: '25%', right: '20%' }}>4. ส่งรายงาน</span>
 
-            {/* Agent Overlays */}
-            {AGENTS.map((agent, i) => (
-              <div
-                key={agent.id}
-                className="agent-overlay"
-                style={agent.position}
-              >
-                {i === activeIdx && (
-                  <div className="agent-status-bubble" style={{ background: agent.bgColor }}>
-                    {agent.task}
-                  </div>
-                )}
+              {/* Agent Overlays */}
+              {AGENTS.map((agent, i) => (
                 <div
-                  className={`agent-avatar ${i === activeIdx ? 'active' : ''}`}
-                  style={{
-                    background: i === activeIdx ? agent.bgColor : 'rgba(30,58,95,0.8)',
-                    borderColor: i === activeIdx ? agent.color : 'transparent',
-                  }}
+                  key={agent.id}
+                  className="agent-overlay"
+                  style={agent.position}
                 >
-                  {agent.emoji}
+                  {i === activeIdx && (
+                    <div className="agent-status-bubble" style={{ background: agent.bgColor }}>
+                      {agent.task}
+                    </div>
+                  )}
+                  <div
+                    className={`agent-avatar ${i === activeIdx ? 'active' : ''}`}
+                    style={{
+                      background: i === activeIdx ? agent.bgColor : 'rgba(30,58,95,0.8)',
+                      borderColor: i === activeIdx ? agent.color : 'transparent',
+                    }}
+                  >
+                    {agent.emoji}
+                  </div>
+                  <span className="agent-name-tag">{agent.name}</span>
                 </div>
-                <span className="agent-name-tag">{agent.name}</span>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </main>
@@ -202,7 +204,7 @@ export function AgentOffice() {
       <aside className="office-chat">
         <div className="chat-header">
           <div>
-            <div className="chat-header-title">Team Chat</div>
+            <div className="chat-header-title">ห้องแชททีมงาน</div>
             <div className="chat-header-channel">#int-general</div>
           </div>
           <div className="chat-header-dots">
@@ -220,20 +222,20 @@ export function AgentOffice() {
               <div className="chat-agent-name">{activeAgent.emoji} {activeAgent.name}</div>
               <div className="chat-agent-role">{activeAgent.role}</div>
             </div>
-            <span className="chat-agent-status-badge working">Working</span>
+            <span className="chat-agent-status-badge working">กำลังทำงาน</span>
           </div>
           <div className="chat-agent-stats">
             <div className="chat-agent-stat">
-              <div className="chat-agent-stat-label">Status</div>
-              <div className="chat-agent-stat-value" style={{ color: activeAgent.color }}>Online</div>
+              <div className="chat-agent-stat-label">สถานะ</div>
+              <div className="chat-agent-stat-value" style={{ color: activeAgent.color }}>ออนไลน์</div>
             </div>
             <div className="chat-agent-stat">
-              <div className="chat-agent-stat-label">Tasks</div>
+              <div className="chat-agent-stat-label">จำนวนงาน</div>
               <div className="chat-agent-stat-value">{activeAgent.tasks.length}</div>
             </div>
             <div className="chat-agent-stat">
-              <div className="chat-agent-stat-label">Risk</div>
-              <div className="chat-agent-stat-value" style={{ color: '#22c55e' }}>Low</div>
+              <div className="chat-agent-stat-label">ความเสี่ยง</div>
+              <div className="chat-agent-stat-value" style={{ color: '#22c55e' }}>ต่ำ</div>
             </div>
           </div>
           <div className="chat-agent-tasks">
@@ -259,20 +261,20 @@ export function AgentOffice() {
         {/* Chat Input */}
         <div className="chat-input-area">
           <div className="chat-input-box">
-            <input type="text" placeholder="พิมพ์คำสั่งให้ agent ได้เลย..." readOnly />
+            <input type="text" placeholder="พิมพ์คำสั่งให้บอทได้เลย..." readOnly />
             <button className="chat-input-send">➤</button>
           </div>
           <div className="chat-quick-actions">
             {AGENTS.map(a => (
-              <button key={a.id} className="chat-quick-btn">Ask {a.name.split(' ')[0]}</button>
+              <button key={a.id} className="chat-quick-btn">ถาม {a.name}</button>
             ))}
           </div>
         </div>
 
         {/* Bottom Actions */}
         <div className="chat-bottom-actions">
-          <button className="chat-action-btn secondary">📥 Save to Notion</button>
-          <button className="chat-action-btn primary">▶ Send to Next</button>
+          <button className="chat-action-btn secondary">📥 บันทึกไปยัง Notion</button>
+          <button className="chat-action-btn primary">▶ ส่งไปยัง Next</button>
         </div>
       </aside>
     </div>
